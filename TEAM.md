@@ -45,8 +45,9 @@ Mỗi người có một ZIP cùng tên trong `work/assignments/`, ví dụ `wor
 ### Trạng thái chuẩn bị
 
 - Đã cài môi trường Python tại `.venv/`, dependency và gói class-b; giữ nguyên manifest demo/calibration của starter.
-- Đã chuẩn bị ảnh theo vai trò, thư mục `exports/before/`, `exports/after/`, mẫu QC và khung báo cáo cá nhân. Phiếu QC chưa trả lời, báo cáo chưa ghi đóng góp thực tế.
-- Chưa thao tác CVAT, chưa gán nhãn, chưa review và chưa có XML bài nộp. Huy cần kiểm quyền tạo task, giao job và export với tài khoản CVAT của lớp.
+- Đã nhận export lần đầu của Khải, Khánh và bản độc lập của Minh; tổng hợp đủ 20 ảnh OMS và 8 ảnh pose vào `exports/before/`. Sau review, `exports/after/` có 41 box và 10 skeleton; checker báo 0 ERROR, 8 REVIEW do giữ can_review của trẻ.
+- Phiếu QC và review log đã được điền, giữ nguyên câu hỏi và cột của mẫu. Hiện chỉ hoàn thiện báo cáo cá nhân của Huy trong phần tổng hợp này. Báo cáo của Khải, Khánh và Minh do từng bạn tự viết và cập nhật; báo cáo nhóm sẽ viết sau khi các báo cáo được merge vào main và pull về máy.
+- Hai ca pose wb05 và wb03 đã được sửa; trưởng nhóm xác nhận Khải đã xác nhận cả hai. Review log không còn mục open. Quyết định hiện tại vẫn là Hold cho bước kiểm lại bản after bằng cách import/export qua task chung CVAT và tổng hợp hồ sơ sau khi cập nhật main. Chưa commit hoặc push phần tổng hợp này.
 
 ## Phạm vi ảnh và cách phối hợp
 

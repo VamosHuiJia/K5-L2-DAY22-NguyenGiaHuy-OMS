@@ -1,9 +1,9 @@
 item,question,answer,evidence,reviewer
-1,Mọi person kể cả trẻ đã có box?,,,
-2,Mọi child_seat kể cả ghế trống đã có box?,,,
-3,Seat đúng seat map và trùng ghế có lý do?,,,
-4,Age có căn cứ và ca nghi trẻ đã can_review?,,,
-5,Belt khớp bằng chứng nhìn thấy?,,,
-6,Item đủ cỡ và không phải bộ phận xe?,,,
-7,Box ôm phần nhìn thấy và occluded đúng?,,,
-8,Đã lưu và export XML đủ thuộc tính?,,,
+1,Mọi person kể cả trẻ đã có box?,yes,"exports/after/oms.xml: 20 box person trên 20 ảnh; trẻ có ở wb04, wb05, wb08, wb13, wb15, wb17, wb18, wb20. Đã đối chiếu ảnh gốc; xem review_log R_PENDING.",Nguyễn Gia Huy
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,"exports/after/oms.xml: 15 child_seat; giữ ghế trống ở wb06 S3, wb07 S3, wb09 S3, wb16 S5, wb17 S5, wb18 S5, wb20 S3.",Nguyễn Gia Huy
+3,Seat đúng seat map và trùng ghế có lý do?,yes,"Tất cả box dùng S3 hoặc S5, phù hợp zoe_rear_v1; không gán S1/S2. Không có hai person cùng seat. Skeleton nối box qua tên ảnh và seat.",Nguyễn Gia Huy
+4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,8 box age=child đều can_review=true; có ghế trẻ/ghế sơ sinh làm căn cứ. Không suy tuổi từ kích thước pixel; 8 R_PENDING được giải thích trong review_log.,Nguyễn Gia Huy
+5,Belt khớp bằng chứng nhìn thấy?,yes,"Không gán fastened khi thiếu dây chéo vai–hông. Giữ unknown cho trẻ wb04, wb05, wb08, wb13; các trường hợp còn lại không thấy dây ở phần thân quan sát được. Bất đồng belt wb08 được ghi trong DOUBLE_OMS.",Nguyễn Gia Huy
+6,Item đủ cỡ và không phải bộ phận xe?,yes,"6 item: wb10 b1/b2, wb12 b2, wb13 b2, wb16 b1, wb19 b1; cạnh ngắn tối thiểu 156 px, là túi/hộp/ba lô rời, không phải phần cố định của xe.",Nguyễn Gia Huy
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,"Giữ tọa độ box sau đối chiếu phần nhìn thấy; sửa occluded cho child_seat wb04/wb05/wb08 và person wb05/wb13. Xem VIS_OCC trong review_log. Hai vấn đề pose wb05 và wb03 đã sửa, có xác nhận của Khải do trưởng nhóm cung cấp.",Nguyễn Gia Huy
+8,Đã lưu và export XML đủ thuộc tính?,no,"Bản gốc đã export CVAT 1.1 và có đủ thuộc tính. Bốn XML tổng hợp hiện đủ 20 ảnh OMS/8 ảnh pose, không có meta; bản after đã sửa trực tiếp từ XML và chưa import/export lại qua task chung CVAT. Cần hoàn thành bước này và chạy lại checker trước bàn giao.",Nguyễn Gia Huy
