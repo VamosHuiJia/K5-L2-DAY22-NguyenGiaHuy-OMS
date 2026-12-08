@@ -99,21 +99,22 @@
     }
   ],
   "qc_item_8": "no",
-  "missing_individual_reports": [
-    "report/team/2A202603204_MaiQuangKhai.md",
-    "report/team/2A202603238_NguyenQuocKhanh.md",
-    "report/team/2A202603228_DoanQuangMinh.md"
-  ],
+  "missing_individual_reports": [],
   "decision": "Hold",
   "submission_complete": false,
   "notes": [
     "0 schema ERROR does not certify visual label accuracy.",
     "Source exports and before annotations are unchanged.",
     "No gold available; no error rate, accuracy or PCK computed.",
-    "After XML has not yet been imported/exported through the shared CVAT task.",
-    "Other individual reports are expected from main after members merge their own work; local absence does not imply they have not written them.",
-    "Full verify-submission is to be rerun after pulling main and completing the group report."
+    "All four member-authored reports are present; peer reports were not edited.",
+    "Group report is completed; verify-submission passes.",
+    "QC item 8 is pending confirmation of final save/export by the editor and reviewer."
   ],
   "confirmation_source": "Trưởng nhóm xác nhận trong cuộc trao đổi ngày 08/12/2026 rằng Khải đã xác nhận sửa cả wb05 và wb03.",
-  "group_report_status": "Template retained; write after pulling main with member-authored reports."
+  "group_report_status": "Completed from all four member reports after main update; four original sections retained.",
+  "verify_submission": "passed",
+  "remaining_requirements": [
+    "Editor and reviewer confirm final save/export in CVAT, update QC item 8 and rerun validation.",
+    "Final Git commit, push, day22-submission tag and LMS submission remain user-controlled."
+  ]
 }

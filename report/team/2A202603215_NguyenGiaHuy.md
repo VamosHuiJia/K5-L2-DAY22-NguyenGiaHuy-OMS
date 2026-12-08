@@ -18,7 +18,7 @@ Em giữ `belt=unknown` cho trẻ ở wb08 vì chưa đủ bằng chứng để 
 
 Phiếu QC giữ đủ 8 câu hỏi, có bằng chứng và người kiểm. Review log có 25 mục: 10 mục đã sửa và 15 mục được giữ lại sau đối chiếu, không còn mục open. Checker của bản đầu và bản sau đều có 0 ERROR, 8 REVIEW; tám REVIEW là cờ can_review của trẻ và được giữ theo guideline. Cả 10 skeleton của bản after đều thỏa scope theo trạng thái điểm đã ghi.
 
-Bản after hiện được tổng hợp và sửa từ XML, chưa được import và export lại qua task chung CVAT. Em giữ quyết định Hold cho bước xác nhận cuối này, không dùng kết quả 0 ERROR để kết luận mọi tọa độ đều đúng với gold. Báo cáo cá nhân của các thành viên do từng bạn tự viết; báo cáo nhóm sẽ được tổng hợp sau khi các báo cáo được merge vào main và cập nhật về máy.
+Bản after hiện được tổng hợp và sửa từ XML, còn bước xác nhận lưu và xuất bản cuối trên CVAT. Với vai trò người kiểm tra, em giữ quyết định Hold cho đến khi bước này hoàn tất; không dùng kết quả 0 ERROR để kết luận mọi tọa độ đều đúng với gold. Sau khi cập nhật main, em đã đọc đủ báo cáo do các thành viên tự viết và tổng hợp [báo cáo nhóm](group_report.md), đối chiếu các mô tả với XML và review log.
 
 ## Bằng chứng
 
