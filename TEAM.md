@@ -46,8 +46,8 @@ Mỗi người có một ZIP cùng tên trong `work/assignments/`, ví dụ `wor
 
 - Đã cài môi trường Python tại `.venv/`, dependency và gói class-b; giữ nguyên manifest demo/calibration của starter.
 - Đã nhận export lần đầu của Khải, Khánh và bản độc lập của Minh; tổng hợp đủ 20 ảnh OMS và 8 ảnh pose vào `exports/before/`. Sau review, `exports/after/` có 41 box và 10 skeleton; checker báo 0 ERROR, 8 REVIEW do giữ can_review của trẻ.
-- Phiếu QC và review log đã được điền, giữ nguyên câu hỏi và cột của mẫu. Hiện chỉ hoàn thiện báo cáo cá nhân của Huy trong phần tổng hợp này. Báo cáo của Khải, Khánh và Minh do từng bạn tự viết và cập nhật; báo cáo nhóm sẽ viết sau khi các báo cáo được merge vào main và pull về máy.
-- Hai ca pose wb05 và wb03 đã được sửa; trưởng nhóm xác nhận Khải đã xác nhận cả hai. Review log không còn mục open. Quyết định hiện tại vẫn là Hold cho bước kiểm lại bản after bằng cách import/export qua task chung CVAT và tổng hợp hồ sơ sau khi cập nhật main. Chưa commit hoặc push phần tổng hợp này.
+- Phiếu QC và review log đã được điền, giữ nguyên câu hỏi và cột của mẫu. Đã cập nhật main và có đủ bốn báo cáo cá nhân; báo cáo của Khải, Khánh và Minh được giữ nguyên theo bản từng thành viên tự viết. Huy đã tổng hợp báo cáo nhóm từ các báo cáo, XML và review log.
+- Hai ca pose wb05 và wb03 đã được sửa; trưởng nhóm xác nhận Khải đã xác nhận cả hai. Review log không còn mục open. Hồ sơ cục bộ đủ và đã qua verify-submission. Người sửa và người kiểm tra cần xác nhận bước lưu, xuất bản cuối trên CVAT để hoàn tất QC số 8; quyết định hiện tại là Hold. Chưa commit hoặc push phần cập nhật báo cáo nhóm này.
 
 ## Phạm vi ảnh và cách phối hợp
 
