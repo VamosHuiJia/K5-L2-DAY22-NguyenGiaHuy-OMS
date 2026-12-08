@@ -1,0 +1,119 @@
+{
+  "files": {
+    "exports/before/oms.xml": {
+      "images": 20,
+      "boxes": 41,
+      "skeletons": 0,
+      "sha256": "89f182aaf38fad23929b273b66f26d1accaa068e2d754802872e880d0800b0a2"
+    },
+    "exports/before/pose.xml": {
+      "images": 8,
+      "boxes": 0,
+      "skeletons": 9,
+      "sha256": "f372397206a73ac5db16cb83926dddfa0e7216e9f612fd74214a913b2d78e768"
+    },
+    "exports/after/oms.xml": {
+      "images": 20,
+      "boxes": 41,
+      "skeletons": 0,
+      "sha256": "624ea959a2faada5d846bd2d735d942d230f79dc6cda53f29815425066064fc9"
+    },
+    "exports/after/pose.xml": {
+      "images": 8,
+      "boxes": 0,
+      "skeletons": 10,
+      "sha256": "82dcb9813e157e6403606c3f822784c9f42539020480702cdcd2beba474ed9a1"
+    }
+  },
+  "box_classes": {
+    "person": 20,
+    "child_seat": 15,
+    "item": 6
+  },
+  "schema_error_count": 0,
+  "review_status_counts": {
+    "fixed": 10,
+    "ignored": 15
+  },
+  "open_review_cases": [],
+  "pose_scope": [
+    {
+      "image": "d22_wb01.jpg",
+      "annotation": "e8e680bd647e83b3-p1",
+      "seat": "S3",
+      "scope": "IN_SCOPE"
+    },
+    {
+      "image": "d22_wb03.jpg",
+      "annotation": "736df97a23bc2eb4-p1",
+      "seat": "S3",
+      "scope": "IN_SCOPE"
+    },
+    {
+      "image": "d22_wb03.jpg",
+      "annotation": "736df97a23bc2eb4-p2",
+      "seat": "S5",
+      "scope": "IN_SCOPE"
+    },
+    {
+      "image": "d22_wb04.jpg",
+      "annotation": "92258c17549c4aac-p1",
+      "seat": "S3",
+      "scope": "IN_SCOPE"
+    },
+    {
+      "image": "d22_wb05.jpg",
+      "annotation": "34a27eb5dca8b327-p1",
+      "seat": "S3",
+      "scope": "IN_SCOPE"
+    },
+    {
+      "image": "d22_wb08.jpg",
+      "annotation": "845c2db7baf30990-p1",
+      "seat": "S3",
+      "scope": "IN_SCOPE"
+    },
+    {
+      "image": "d22_wb08.jpg",
+      "annotation": "845c2db7baf30990-p2",
+      "seat": "S5",
+      "scope": "IN_SCOPE"
+    },
+    {
+      "image": "d22_wb09.jpg",
+      "annotation": "5adaf6423f2118eb-p1",
+      "seat": "S5",
+      "scope": "IN_SCOPE"
+    },
+    {
+      "image": "d22_wb13.jpg",
+      "annotation": "b3c031e8f6ed0651-p1",
+      "seat": "S3",
+      "scope": "IN_SCOPE"
+    },
+    {
+      "image": "d22_wb20.jpg",
+      "annotation": "899305b791615060-p1",
+      "seat": "S5",
+      "scope": "IN_SCOPE"
+    }
+  ],
+  "qc_item_8": "no",
+  "missing_individual_reports": [
+    "report/team/2A202603204_MaiQuangKhai.md",
+    "report/team/2A202603238_NguyenQuocKhanh.md",
+    "report/team/2A202603228_DoanQuangMinh.md"
+  ],
+  "decision": "Hold",
+  "submission_complete": false,
+  "notes": [
+    "0 schema ERROR does not certify visual label accuracy.",
+    "Source exports and before annotations are unchanged.",
+    "No gold available; no error rate, accuracy or PCK computed.",
+    "After XML has not yet been imported/exported through the shared CVAT task.",
+    "Other individual reports are expected from main after members merge their own work; local absence does not imply they have not written them.",
+    "Full verify-submission is to be rerun after pulling main and completing the group report."
+  ],
+  "confirmation_source": "Trưởng nhóm xác nhận trong cuộc trao đổi ngày 08/12/2026 rằng Khải đã xác nhận sửa cả wb05 và wb03.",
+  "group_report_status": "Template retained; write after pulling main with member-authored reports."
+}
