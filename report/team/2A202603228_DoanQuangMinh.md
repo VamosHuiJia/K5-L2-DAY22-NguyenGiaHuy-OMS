@@ -64,9 +64,6 @@ Hai điểm đề nghị reviewer xem kỹ:
 - Pose wb13: 9 điểm `occluded` là vị trí suy ra trên ảnh tối.
 - Cờ `occluded` khi người bị mép ảnh cắt: wb15 đang bật, wb08 và wb11 đang tắt. Guideline chưa nói rõ trường hợp này, nhóm cần thống nhất.
 
-### Sử dụng AI
-
-Dùng Claude Code để giải thích guideline, viết script tạo task CVAT, export, chạy checker, rà vị trí box và điểm trên ảnh tăng sáng, và soạn báo cáo này. Các góp ý vị trí được chỉnh lại trong CVAT qua nhiều vòng, nên bản này độc lập với nhãn của thành viên khác nhưng không độc lập với góp ý của AI.
 
 ## Bằng chứng
 
