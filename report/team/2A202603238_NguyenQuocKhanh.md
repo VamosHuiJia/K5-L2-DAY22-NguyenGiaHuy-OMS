@@ -13,7 +13,7 @@
 ## Đóng góp và kiểm chéo
 
 1. **Sửa toàn bộ lỗi cố ý trong `work_noisy.xml` (`d22_wb11.jpg`–`d22_wb20.jpg`):**
-   - `d22_wb11.jpg`: Sửa lỗi layout `seat=S1` → `S3`, bổ sung `belt=not_fastened` cho người ngồi trái ảnh; vẽ bổ sung box `person` còn thiếu ở `S5` (`age=adult`, `belt=not_fastened`, `occluded=1`).
+   - `d22_wb11.jpg`: Sửa lỗi layout `seat=S1` → `S3`, bổ sung `belt=not_fastened` cho người ngồi trái ảnh; vẽ bổ sung box `person` còn thiếu ở `S5` (`age=adult`, `belt=not_fastened`).
    - `d22_wb12.jpg`: Bổ sung `belt=not_fastened` cho `person` ở `S3`; sửa nhãn thùng carton ở `S5` từ `person` → `item`.
    - `d22_wb13.jpg`: Giữ `child_seat` (`S3`) và `item` (`S5`); vẽ bổ sung box `person` cho em bé sơ sinh nằm trong ghế ở `S3` (`age=child`, `belt=unknown`, `can_review=true`, `occluded=1`).
    - `d22_wb14.jpg`: Xóa 1 box `person` bị trùng lặp ở `S3`, cập nhật `belt=not_fastened`.
